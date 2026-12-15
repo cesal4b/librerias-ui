@@ -1,0 +1,19 @@
+@import "tailwindcss" source(none);
+@source "./";
+@import "../../shared/shadcn-theme.css";
+
+/* Requerido por cosmic-button.tsx (ver su comentario de cabecera) */
+@keyframes cosmic-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes cosmic-spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}
+@utility animate-cosmic-spin {
+  animation: cosmic-spin 3s linear infinite;
+}
+@utility animate-cosmic-spin-slow {
+  animation: cosmic-spin-slow 5s linear infinite;
+}

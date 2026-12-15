@@ -1,0 +1,79 @@
+[
+  {
+    "name": "dock",
+    "cssVars": {
+      "light": {},
+      "dark": {}
+    }
+  },
+  {
+    "name": "text-effect",
+    "cssVars": {
+      "light": {},
+      "dark": {}
+    }
+  },
+  {
+    "name": "animated-group",
+    "cssVars": {
+      "light": {},
+      "dark": {}
+    }
+  },
+  {
+    "name": "glow-effect",
+    "cssVars": {
+      "light": {},
+      "dark": {}
+    }
+  },
+  {
+    "name": "spotlight",
+    "cssVars": {
+      "light": {},
+      "dark": {}
+    }
+  },
+  {
+    "name": "tilt",
+    "cssVars": {
+      "light": {},
+      "dark": {}
+    }
+  },
+  {
+    "name": "carousel",
+    "cssVars": {
+      "light": {},
+      "dark": {}
+    }
+  },
+  {
+    "name": "infinite-slider",
+    "cssVars": {
+      "light": {},
+      "dark": {}
+    }
+  },
+  {
+    "name": "text-shimmer",
+    "cssVars": {
+      "light": {},
+      "dark": {}
+    }
+  },
+  {
+    "name": "progressive-blur",
+    "cssVars": {
+      "light": {},
+      "dark": {}
+    }
+  },
+  {
+    "name": "border-trail",
+    "cssVars": {
+      "light": {},
+      "dark": {}
+    }
+  }
+]

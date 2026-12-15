@@ -99,6 +99,18 @@ const extras: Record<string, { docs: string[]; antiGeneric: string }> = {
     docs: ["MCP: npm i shadcn-studio-mcp (sin actualizar desde enero de 2026, verifica que siga funcionando)", "Licencia: shadcnstudio.com/license — Commons Clause, no redistribuir componentes"],
     antiGeneric: "Si no tienes licencia Pro, pide el look con shadcn/ui gratis en vez de copiar sus bloques reales (la licencia no lo permite fuera de un proyecto propio).",
   },
+  cultui: {
+    docs: ["Documentación para la IA: https://www.cult-ui.com/llms.txt", "Índice del registro: https://www.cult-ui.com/r/registry.json"],
+    antiGeneric: "Apóyate en sus componentes menos vistos (carrusel 3D, grid beam, botón cósmico) en vez de los más parecidos a shadcn normal (minimal-card, texture-card).",
+  },
+  animateui: {
+    docs: ["Documentación para la IA: https://animate-ui.com/llms.txt", "CLI para animar componentes shadcn ya instalados: npx @animate-ui/cli@latest animate <componentes>"],
+    antiGeneric: "No te quedes solo en sus fondos (Gradient, Hexagon, Topography): combínalos con un tema de color propio, porque por sí solos se ven como la demo oficial.",
+  },
+  motionprimitives: {
+    docs: ["No tiene llms.txt: pásale a la IA el código de los componentes de motion-primitives.com/docs que vayas a usar.", "CLI propio: npx motion-primitives@latest add <componente>"],
+    antiGeneric: "Usa 2-3 efectos como máximo (por ejemplo Spotlight en el hero y Tilt en las tarjetas); spotlight y glow ya son reconocibles en sitios hechos con IA si se abusa de ellos.",
+  },
 };
 
 /** Instrucción completa para pegar en Lovable, v0, Cursor o Claude Code */

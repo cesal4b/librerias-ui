@@ -32,4 +32,7 @@ export const responsive: Record<string, { level: Responsive; why: string }> = {
   tailkits: { level: "Parcial", why: "El HTML es responsivo, pero no trae JavaScript: el botón del menú móvil no hace nada hasta que lo programes." },
   launchui: { level: "Completo", why: "El navbar colapsa con un Sheet (panel lateral) propio, los títulos y grillas (features, footer) ya traen clases responsivas de Tailwind." },
   shadcnstudio: { level: "Variable", why: "No se pudo verificar en vivo: su licencia (Commons Clause) prohíbe copiar sus bloques reales para probarlos aquí. Depende de cada componente/tema." },
+  cultui: { level: "Parcial", why: "Sus componentes (carrusel 3D, tarjetas, botones) se ven bien en cualquier tamaño, pero no trae navbar ni menú móvil: eso lo armas tú." },
+  animateui: { level: "Parcial", why: "Sus fondos y botones se adaptan solos al contenedor, pero tampoco trae navbar con menú móvil: como en Cult UI, eso lo armas tú." },
+  motionprimitives: { level: "Parcial", why: "Dock, Tilt, Carousel y los demás efectos funcionan en cualquier tamaño, pero no trae un navbar con menú móvil propio: lo armas tú." },
 };

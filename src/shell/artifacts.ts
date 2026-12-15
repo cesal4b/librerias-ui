@@ -102,4 +102,16 @@ export const artifactCompat: Record<string, { level: ArtifactLevel; why: string 
     level: "Parcial",
     why: "Es shadcn/ui + Tailwind por debajo, así que el estilo se recrea a mano con el Play CDN, igual que shadcn/ui. El contenido real (bloques, temas) tiene licencia Commons Clause que prohíbe redistribuirlo de todas formas.",
   },
+  cultui: {
+    level: "Parcial",
+    why: "Registro shadcn + `motion` (portable vía CDN), igual que Magic UI o Kibo, pero la base es Tailwind v4 compilado: el resultado final se recrea a mano con el Play CDN.",
+  },
+  animateui: {
+    level: "Parcial",
+    why: "Depende de su propio paquete `@animate-ui/react` (cargable por esm.sh, igual que `motion`) además de Tailwind v4 compilado: misma limitación que shadcn/ui, con el riesgo extra de que ese paquete jale alguna dependencia pesada (Base UI, Embla) según qué parte se use.",
+  },
+  motionprimitives: {
+    level: "Parcial",
+    why: "Registro shadcn + `motion` (de las animaciones más portables de la lista vía CDN), pero el tema base sigue dependiendo de Tailwind v4 compilado: se recrea a mano con el Play CDN.",
+  },
 };
